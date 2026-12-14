@@ -53,6 +53,7 @@ Telling an agent to "write good tests" doesn't help much. Agent Playbook gives i
 | [refactor-safely](skills/refactor-safely/SKILL.md) | Restructuring code, and proving nothing changed |
 | [change-data-safely](skills/change-data-safely/SKILL.md) | Migrations, backfills and bulk data changes |
 | [secure-change](skills/secure-change/SKILL.md) | Login, permissions, input, secrets and payments |
+| [assess-user-impact](skills/assess-user-impact/SKILL.md) | Speed, cost and scale changes that only help users, with every trade-off brought to the person who decides |
 | [use-external-api](skills/use-external-api/SKILL.md) | Checking real docs and versions instead of guessing |
 | [review-code](skills/review-code/SKILL.md) | Reviews where every finding is verified |
 | [verify-and-report](skills/verify-and-report/SKILL.md) | Honest, evidence-based completion reports |

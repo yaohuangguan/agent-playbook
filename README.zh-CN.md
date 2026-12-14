@@ -53,6 +53,7 @@ AI 编程助手的失败方式很固定：没跑过就说修好了、凭记忆�
 | [refactor-safely](skills/refactor-safely/SKILL.md) | 重构，并证明行为没变 |
 | [change-data-safely](skills/change-data-safely/SKILL.md) | 迁移、回填和批量改数据 |
 | [secure-change](skills/secure-change/SKILL.md) | 登录、权限、输入、密钥和支付 |
+| [assess-user-impact](skills/assess-user-impact/SKILL.md) | 为速度、成本或规模做的改动只给用户带来好处，有取舍的先交给做决定的人 |
 | [use-external-api](skills/use-external-api/SKILL.md) | 查证文档和版本，不靠猜 |
 | [review-code](skills/review-code/SKILL.md) | 审代码，每个问题都要验证 |
 | [verify-and-report](skills/verify-and-report/SKILL.md) | 基于证据如实汇报完成情况 |
